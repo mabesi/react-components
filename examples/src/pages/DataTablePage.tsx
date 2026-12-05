@@ -1,5 +1,4 @@
-import React from 'react';
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { DataTable, useTheme, useI18n } from '@mabesi/react-components';
 import type { Column, RowAction } from '@mabesi/react-components';
@@ -40,9 +39,12 @@ const generateUsers = (count: number, locale: string): User[] => {
 export default function DataTablePage() {
     const { themeName, setTheme } = useTheme();
     const { locale, setLocale, t } = useI18n();
-    const [data, setData] = useState<User[]>(generateUsers(100, locale));
+    const [data, setData] = useState<User[]>(() => generateUsers(100, locale));
     const [selectedRows, setSelectedRows] = useState<User[]>([]);
     const [loading, setLoading] = useState(false);
+    const refreshTimer = useRef<number | undefined>(undefined);
+
+    useEffect(() => () => window.clearTimeout(refreshTimer.current), []);
 
     const columns: Column<User>[] = [
         {
@@ -118,16 +120,17 @@ export default function DataTablePage() {
     const actions: RowAction<User>[] = [
         {
             label: t.common.edit,
-            icon: '✏️',
+            icon: 'Edit',
             onClick: (row) => alert(`${locale === 'pt-BR' ? 'Editando' : 'Editing'} ${row.name}`),
             className: 'action-edit'
         },
         {
             label: t.common.delete,
-            icon: '🗑️',
+            icon: 'Delete',
             onClick: (row) => {
                 if (confirm(`${locale === 'pt-BR' ? 'Excluir' : 'Delete'} ${row.name}?`)) {
                     setData(data.filter(d => d.id !== row.id));
+                    setSelectedRows(rows => rows.filter(selected => selected.id !== row.id));
                 }
             },
             disabled: (row) => !row.active,
@@ -136,9 +139,11 @@ export default function DataTablePage() {
     ];
 
     const handleRefresh = () => {
+        window.clearTimeout(refreshTimer.current);
         setLoading(true);
-        setTimeout(() => {
+        refreshTimer.current = window.setTimeout(() => {
             setData(generateUsers(100, locale));
+            setSelectedRows([]);
             setLoading(false);
         }, 1000);
     };
@@ -147,7 +152,7 @@ export default function DataTablePage() {
         <div className="example-page">
             <Link to="/" className="back-link">← Back to Examples</Link>
 
-            <h1>📊 DataTable Component</h1>
+            <h1>DataTable Component</h1>
             <p className="subtitle">
                 Demonstrating sorting, pagination, selection, and actions with automatic i18n support.
                 Switch languages to see locale-aware date, currency, and text formatting.
@@ -155,8 +160,8 @@ export default function DataTablePage() {
 
             <div className="controls">
                 <div className="control-group">
-                    <label>Theme:</label>
-                    <select value={themeName} onChange={(e) => setTheme(e.target.value as any)}>
+                    <label htmlFor="datatable-theme">Theme:</label>
+                    <select id="datatable-theme" value={themeName} onChange={(e) => setTheme(e.target.value as any)}>
                         <option value="default">Default</option>
                         <option value="minimal">Minimal</option>
                         <option value="modern">Modern</option>
@@ -165,8 +170,8 @@ export default function DataTablePage() {
                 </div>
 
                 <div className="control-group">
-                    <label>Language:</label>
-                    <select value={locale} onChange={(e) => setLocale(e.target.value as any)}>
+                    <label htmlFor="datatable-language">Language:</label>
+                    <select id="datatable-language" value={locale} onChange={(e) => setLocale(e.target.value as any)}>
                         <option value="en">English</option>
                         <option value="pt-BR">Português (BR)</option>
                     </select>
@@ -175,16 +180,16 @@ export default function DataTablePage() {
 
             <div className="action-buttons">
                 <button className="btn-refresh" onClick={handleRefresh} disabled={loading}>
-                    <span className="btn-icon">🔄</span>
+                    <span className="btn-icon" aria-hidden="true">↻</span>
                     <span className="btn-text">Refresh Data</span>
                 </button>
-                <button className="btn-clear" onClick={() => setData([])} disabled={data.length === 0}>
-                    <span className="btn-icon">🗑️</span>
+                <button className="btn-clear" onClick={() => { setData([]); setSelectedRows([]); }} disabled={data.length === 0}>
+                    <span className="btn-icon" aria-hidden="true">×</span>
                     <span className="btn-text">Clear All</span>
                 </button>
                 {data.length === 0 && (
-                    <button className="btn-restore" onClick={() => setData(generateUsers(50, locale))}>
-                        <span className="btn-icon">↩️</span>
+                    <button className="btn-restore" onClick={() => { setData(generateUsers(50, locale)); setSelectedRows([]); }}>
+                        <span className="btn-icon" aria-hidden="true">↩</span>
                         <span className="btn-text">Restore Data</span>
                     </button>
                 )}
@@ -195,7 +200,7 @@ export default function DataTablePage() {
                             <span className="selection-text">rows selected</span>
                         </div>
                         <button className="btn-clear-selection" onClick={() => setSelectedRows([])}>
-                            <span className="btn-icon">✖</span>
+                            <span className="btn-icon" aria-hidden="true">×</span>
                             <span className="btn-text">Clear Selection</span>
                         </button>
                     </>
@@ -204,7 +209,7 @@ export default function DataTablePage() {
 
             <div className="content-container">
                 <div className="section-header">
-                    <h2 className="section-title">📋 Locale-Aware Table Example</h2>
+                    <h2 className="section-title">Locale-aware table example</h2>
                     <p className="section-description">
                         Full-featured table with automatic i18n support. Notice how dates, currency,
                         departments, status labels, and action buttons automatically adapt to the selected language.

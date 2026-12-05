@@ -5,6 +5,12 @@ import { Alert, Card, CardBody, useI18n } from '@mabesi/react-components';
 import { CodeBlock } from '../components/CodeBlock';
 import './Pages.css';
 
+const BoltIcon = () => (
+    <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
+        <path d="M8.5 1.5 3 9h4l-.5 5.5L13 7H9z" />
+    </svg>
+);
+
 export const AlertPage: React.FC = () => {
     const { locale, setLocale } = useI18n();
 
@@ -13,14 +19,14 @@ export const AlertPage: React.FC = () => {
             <Link to="/" className="back-link">← Back to Examples</Link>
 
             <header className="component-page-header">
-                <h1>⚠️ Alert Component</h1>
+                <h1>Alert Component</h1>
                 <p className="subtitle">Feedback messages for user actions with automatic i18n support.</p>
             </header>
 
             <div className="controls">
                 <div className="control-group">
-                    <label>Language:</label>
-                    <select value={locale} onChange={(e) => setLocale(e.target.value as any)}>
+                    <label htmlFor="alert-language">Language:</label>
+                    <select id="alert-language" value={locale} onChange={(e) => setLocale(e.target.value as any)}>
                         <option value="en">English</option>
                         <option value="pt-BR">Português (BR)</option>
                     </select>
@@ -75,7 +81,7 @@ export const AlertPage: React.FC = () => {
                 </div>
                 <div className="example-item">
                     <Alert variant="success" title="Congratulations!">
-                        You've successfully completed the tutorial.
+                        You&apos;ve successfully completed the tutorial.
                     </Alert>
                     <Alert variant="warning" title="Maintenance Notice">
                         System maintenance scheduled for tonight at 2 AM.
@@ -83,7 +89,7 @@ export const AlertPage: React.FC = () => {
                 </div>
                 <CodeBlock
                     code={`<Alert variant="success" title="Congratulations!">
-    You've successfully completed the tutorial.
+    You&apos;ve successfully completed the tutorial.
 </Alert>
 <Alert variant="warning" title="Maintenance Notice">
     System maintenance scheduled for tonight at 2 AM.
@@ -115,16 +121,16 @@ export const AlertPage: React.FC = () => {
                     <h2 className="section-title">Custom Icons & Content</h2>
                 </div>
                 <div className="example-item">
-                    <Alert variant="success" icon="🎉">
-                        <strong>Congratulations!</strong> You've leveled up!
+                    <Alert variant="success" icon={<BoltIcon />}>
+                        <strong>Congratulations!</strong> You&apos;ve leveled up!
                     </Alert>
                     <Alert variant="warning" icon={false}>
                         This alert has no icon.
                     </Alert>
                 </div>
                 <CodeBlock
-                    code={`<Alert variant="success" icon="🎉">
-    <strong>Congratulations!</strong> You've leveled up!
+                    code={`<Alert variant="success" icon={<BoltIcon />}>
+    <strong>Congratulations!</strong> You&apos;ve leveled up!
 </Alert>
 <Alert variant="warning" icon={false}>
     This alert has no icon.
@@ -171,10 +177,21 @@ export const AlertPage: React.FC = () => {
                         <CardBody>
                             <h3>Login</h3>
                             <div style={{ marginBottom: '16px' }}>
-                                <label style={{ display: 'block' }}>Username</label>
-                                <input style={{ width: '100%', padding: '8px', marginBottom: '8px' }} />
-                                <label style={{ display: 'block' }}>Password</label>
-                                <input type="password" style={{ width: '100%', padding: '8px', marginBottom: '16px' }} />
+                                <label htmlFor="alert-login-username" style={{ display: 'block' }}>Username</label>
+                                <input
+                                    id="alert-login-username"
+                                    name="username"
+                                    autoComplete="username"
+                                    style={{ width: '100%', padding: '8px', marginBottom: '8px' }}
+                                />
+                                <label htmlFor="alert-login-password" style={{ display: 'block' }}>Password</label>
+                                <input
+                                    id="alert-login-password"
+                                    name="password"
+                                    type="password"
+                                    autoComplete="current-password"
+                                    style={{ width: '100%', padding: '8px', marginBottom: '16px' }}
+                                />
                                 <button style={{ padding: '8px 16px' }}>Login</button>
                             </div>
                             <Alert variant="error" size="small">

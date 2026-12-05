@@ -12,7 +12,7 @@ export const ToastPage: React.FC = () => {
             <Link to="/" className="back-link">← Back to Examples</Link>
 
             <header className="component-page-header">
-                <h1>🍞 Toast Component</h1>
+                <h1>Toast Component</h1>
                 <p className="subtitle">Dismissible notifications.</p>
             </header>
 

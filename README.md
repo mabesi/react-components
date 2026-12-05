@@ -1,12 +1,30 @@
-# MABESI REACT COMPONENTS
-
-A modern, TypeScript-based React component library designed for flexibility, accessibility, and ease of use.
-
 <p align="center">
-    <img src="./banner.png" alt="Mabesi React Components Banner" width="100%" />
+  <img src="logohead.png" alt="React Components — Mabesi" width="300" />
 </p>
 
-## 👀 Overview
+<p align="center">
+  <strong>A complete, theme-aware React UI system with TypeScript, themes, i18n and accessibility.</strong>
+</p>
+
+<p align="center">
+  <a href="#components">Components</a> •
+  <a href="#features">Features</a> •
+  <a href="#quick-start">Quick Start</a> •
+  <a href="#themes">Themes</a> •
+  <a href="#examples">Examples</a>
+</p>
+
+<p align="center">
+  <code>Status: v0.1.3 · MIT · React 18+</code>
+</p>
+
+---
+
+<p align="center">
+  <img src="./banner.png" alt="React Components — 22 components, 4 themes, EN/PT-BR, TypeScript, WCAG 2.1" width="100%" />
+</p>
+
+## Overview
 
 **Mabesi React Components** is a comprehensive UI library built to accelerate web development with React. It focuses on providing a set of high-quality, customizable, and accessible components that fit seamlessly into modern applications.
 
@@ -14,7 +32,7 @@ Built with **TypeScript**, it ensures type safety and excellent developer experi
 
 Whether you are building a simple dashboard or a complex enterprise application, this library provides the building blocks you need to create stunning and functional user interfaces.
 
-## 📦 Components
+## Components
 
 | Component | Description | Key Features |
 |:---|:---|:---|
@@ -41,17 +59,17 @@ Whether you are building a simple dashboard or a complex enterprise application,
 | **[Toast](./docs/TOAST.md)** | Brief, non-blocking notification messages. | • Auto-dismiss with configurable duration<br>• Global `useToast` hook<br>• 4 Semantic variants<br>• Positioning options |
 | **[Tooltip](./docs/TOOLTIP.md)** | Contextual information displayed on hover or focus. | • 4 Positioning options<br>• Custom delays<br>• Rich content support<br>• Keyboard accessible |
 
-[📖 Browse all documentation](./docs/)
+[Browse all documentation](./docs/index.md)
 
-## ✨ Features
+## Features
 
-- **🎨 Theme System**: 4 pre-built themes (default, minimal, modern, compact)
-- **🌍 Internationalization**: Full i18n support (English, Portuguese)
-- **✅ TypeScript First**: Full type safety and IntelliSense support
-- **♿ Accessible**: WCAG 2.1 compliant components
-- **🚀 Modern Stack**: Built with React 18+, Vite, and Vitest
+- **Theme System**: 4 pre-built themes (default, minimal, modern, compact)
+- **Internationalization**: Full i18n support (English, Portuguese)
+- **TypeScript First**: Full type safety and IntelliSense support
+- **Accessible**: WCAG 2.1 compliant components
+- **Modern Stack**: Built with React 18+, Vite, and Vitest
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Installation
 
@@ -75,11 +93,11 @@ function App() {
 }
 ```
 
-## 📚 Documentation
+## Documentation
 
 Detailed documentation for each component is available in the [`docs`](./docs/) directory.
 
-## 🎨 Themes
+## Themes
 
 Switch between 4 pre-built themes:
 
@@ -108,7 +126,7 @@ function ThemeSwitcher() {
 
 
 
-## 🌍 Internationalization
+## Internationalization
 
 Switch languages dynamically:
 
@@ -130,11 +148,11 @@ function LanguageSwitcher() {
 - English (`en`)
 - Portuguese (Brazil) (`pt-BR`)
 
-## 🎯 Examples
+## Examples
 
 Explore the live components in our example application:
 
-👉 **[Live Demo: https://mabesi.github.io/react-components/](https://mabesi.github.io/react-components/)**
+**[Live Demo: https://mabesi.github.io/react-components/](https://mabesi.github.io/react-components/)**
 
 The examples source code is available in the `examples` folder. Use it to see usage patterns and implementation details for every component.
 
@@ -147,7 +165,7 @@ npm run dev
 # Open: http://localhost:3000/ (or the port shown in terminal)
 ```
 
-## 🛠️ Development
+## Development
 
 ### Prerequisites
 
@@ -166,21 +184,21 @@ npm run build
 npm test
 ```
 
-## 👥 Authors & Contributors
+## Authors & Contributors
 
 | [<img loading="lazy" src="https://github.com/mabesi/mabesi/blob/master/octocat-mabesi.png" width=115><br><sub>Plinio Mabesi</sub>](https://github.com/mabesi) |
 | :---: |
 
-## 📄 License
+## License
 
 This project is licensed under the [MIT License](LICENSE).
 
-## ⚠️ Legal Disclaimer
+## Legal Disclaimer
 
 <p align="justify">The use of this tool, for any purpose, will occur at your own risk, being your sole responsibility for any legal implications arising from it.</p>
 <p align="justify">Developers take no responsibility and are not liable for any misuse or damage caused by this program.</p>
 
-## 🙏 Acknowledgements
+## Acknowledgements
 
 Thanks to all these amazing tools that make modern web development possible:
 

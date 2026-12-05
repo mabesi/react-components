@@ -11,7 +11,7 @@ export function BreadcrumbPage() {
             <header className="component-page-header">
                 <h1>Breadcrumb</h1>
                 <p className="subtitle">
-                    Indicate the current page's location within a navigational hierarchy.
+                    Indicate the current page&apos;s location within a navigational hierarchy.
                 </p>
             </header>
 

@@ -4,6 +4,31 @@ import { Button } from '@mabesi/react-components';
 import { CodeBlock } from '../components/CodeBlock';
 import './Pages.css';
 
+const ArrowLeftIcon = () => (
+    <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+        <path d="M13 8H3m4-4L3 8l4 4" />
+    </svg>
+);
+
+const ArrowRightIcon = () => (
+    <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+        <path d="M3 8h10m-4-4 4 4-4 4" />
+    </svg>
+);
+
+const SaveIcon = () => (
+    <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+        <path d="M2.5 3.5h8l3 3v6h-11z" />
+        <path d="M5 3.5v4h6v-4M5 12.5v-3h6v3" />
+    </svg>
+);
+
+const TrashIcon = () => (
+    <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+        <path d="M2.5 4h11M5 4V2.5h6V4M4 4l.7 9h6.6l.7-9M6.5 7v3.5M9.5 7v3.5" />
+    </svg>
+);
+
 export const ButtonPage: React.FC = () => {
     return (
         <div className="example-page">
@@ -70,9 +95,9 @@ export const ButtonPage: React.FC = () => {
                 <div className="example-grid">
                     <Button disabled>Disabled</Button>
                     <Button loading>Loading</Button>
-                </div>
-                <div style={{ marginTop: '20px' }}>
-                    <Button fullWidth>Full Width Button</Button>
+                    <div style={{ width: '100%' }}>
+                        <Button fullWidth>Full Width Button</Button>
+                    </div>
                 </div>
                 <CodeBlock
                     code={`<Button disabled>Disabled</Button>
@@ -89,16 +114,16 @@ export const ButtonPage: React.FC = () => {
                     <p className="section-description">Add icons to the start or end of the button for better visual cues.</p>
                 </div>
                 <div className="example-grid">
-                    <Button startIcon={<span>👈</span>}>Start Icon</Button>
-                    <Button endIcon={<span>👉</span>}>End Icon</Button>
-                    <Button startIcon={<span>💾</span>} variant="primary">Save</Button>
-                    <Button startIcon={<span>🗑️</span>} variant="danger">Delete</Button>
+                    <Button startIcon={<ArrowLeftIcon />}>Start Icon</Button>
+                    <Button endIcon={<ArrowRightIcon />}>End Icon</Button>
+                    <Button startIcon={<SaveIcon />} variant="primary">Save</Button>
+                    <Button startIcon={<TrashIcon />} variant="danger">Delete</Button>
                 </div>
                 <CodeBlock
-                    code={`<Button startIcon={<span>👈</span>}>Start Icon</Button>
-<Button endIcon={<span>👉</span>}>End Icon</Button>
-<Button startIcon={<span>💾</span>} variant="primary">Save</Button>
-<Button startIcon={<span>🗑️</span>} variant="danger">Delete</Button>`}
+                    code={`<Button startIcon={<ArrowLeftIcon />}>Start Icon</Button>
+<Button endIcon={<ArrowRightIcon />}>End Icon</Button>
+<Button startIcon={<SaveIcon />} variant="primary">Save</Button>
+<Button startIcon={<TrashIcon />} variant="danger">Delete</Button>`}
                     language="tsx"
                 />
             </div>

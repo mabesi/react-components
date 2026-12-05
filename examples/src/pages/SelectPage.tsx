@@ -19,7 +19,7 @@ export const SelectPage: React.FC = () => {
             <Link to="/" className="back-link">← Back to Examples</Link>
 
             <header className="component-page-header">
-                <h1>🔽 Select Component</h1>
+                <h1>Select Component</h1>
                 <p className="subtitle">Dropdown menus for selection.</p>
             </header>
 

@@ -34,3 +34,6 @@ yarn-error.log*
 
 # Optional
 .cache
+
+# Impeccable working captures
+.impeccable/incumbent/

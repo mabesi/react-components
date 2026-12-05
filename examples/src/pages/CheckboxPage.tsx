@@ -13,7 +13,7 @@ export const CheckboxPage: React.FC = () => {
             <Link to="/" className="back-link">← Back to Examples</Link>
 
             <header className="component-page-header">
-                <h1>☑️ Checkbox Component</h1>
+                <h1>Checkbox Component</h1>
                 <p className="subtitle">Boolean selection controls.</p>
             </header>
 

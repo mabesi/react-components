@@ -1,4 +1,3 @@
-import React from 'react';
 import { Link } from 'react-router-dom';
 import { ProgressBar, Card, CardBody, Button } from '@mabesi/react-components';
 import { useState, useEffect } from 'react';

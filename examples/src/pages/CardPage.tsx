@@ -22,14 +22,14 @@ export const CardPage: React.FC = () => {
             <Link to="/" className="back-link">← Back to Examples</Link>
 
             <header className="component-page-header">
-                <h1>🎴 Card Component</h1>
+                <h1>Card Component</h1>
                 <p className="subtitle">Flexible content container with transparent, theme-aware styling.</p>
             </header>
 
             <div className="controls">
                 <div className="control-group">
-                    <label>Theme:</label>
-                    <select value={themeName} onChange={(e) => setTheme(e.target.value as any)}>
+                    <label htmlFor="card-theme">Theme:</label>
+                    <select id="card-theme" value={themeName} onChange={(e) => setTheme(e.target.value as any)}>
                         <option value="default">Default</option>
                         <option value="minimal">Minimal</option>
                         <option value="modern">Modern</option>

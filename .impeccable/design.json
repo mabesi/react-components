@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T22:40:00.000Z",
+  "title": "Design System: React Components — Examples Portal",
+  "extensions": {
+    "colorMeta": {
+      "signal-orange": {
+        "role": "primary",
+        "displayName": "Signal Orange",
+        "canonical": "#FF5A2C",
+        "tonalRamp": [
+          "#2B0A03",
+          "#5C1608",
+          "#8D230D",
+          "#B83212",
+          "#E0451C",
+          "#FF5A2C",
+          "#FF8A65",
+          "#FFD9CC"
+        ]
+      },
+      "navy": {
+        "role": "neutral",
+        "displayName": "Ink Navy",
+        "canonical": "#0B1D33",
+        "tonalRamp": [
+          "#050B12",
+          "#081421",
+          "#0B1D33",
+          "#102943",
+          "#173A5E",
+          "#1E4B78",
+          "#3D6F9B",
+          "#A9C3DA"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Cool Paper",
+        "canonical": "#EEF2F7",
+        "tonalRamp": [
+          "#1A222B",
+          "#3A4652",
+          "#5B6978",
+          "#7C8A99",
+          "#9DAAB8",
+          "#C6D1DD",
+          "#E5EBF3",
+          "#F7FAFD"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Workshop Ink",
+        "canonical": "#0A1522",
+        "tonalRamp": [
+          "#050A10",
+          "#0A1522",
+          "#16263A",
+          "#25384F",
+          "#3C526B",
+          "#60758C",
+          "#A4B4C4",
+          "#E4EBF2"
+        ]
+      },
+      "orange-ink": {
+        "role": "primary",
+        "displayName": "Readable Signal",
+        "canonical": "#B83212"
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Steel",
+        "canonical": "#596B80"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Portal headlines and the hero thesis only."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running documentation and interface copy."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Categories, metadata, code bars and specs."
+      }
+    },
+    "shadows": [
+      {
+        "name": "hero-panel",
+        "value": "0 26px 60px rgba(10, 21, 34, 0.18)",
+        "purpose": "Lifts the dark hero composition above the paper."
+      },
+      {
+        "name": "code-card",
+        "value": "0 18px 38px rgba(10, 21, 34, 0.22)",
+        "purpose": "Lifts a dark code card above a light window."
+      }
+    ],
+    "motion": [
+      {
+        "name": "lab-enter",
+        "value": "200ms ease-out",
+        "purpose": "Rise of the selected specimen when the component lab changes."
+      },
+      {
+        "name": "state",
+        "value": "150-250ms ease",
+        "purpose": "Hover, focus and theme color transitions."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "lg",
+        "value": "1080px"
+      },
+      {
+        "name": "md",
+        "value": "900px"
+      },
+      {
+        "name": "sm",
+        "value": "680px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Logo Mark",
+      "kind": "custom",
+      "description": "A component-joint mark: a solid part seated in an orange socket. Used at 42px in the topbar, 48px in the footer and as the favicon.",
+      "html": "<svg width=\"64\" height=\"64\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#0B1D33\"/><path d=\"M12 18 H30 Q34 18 34 22 V30 L48 26 V38 L34 34 V42 Q34 46 30 46 H12 Q8 46 8 42 V22 Q8 18 12 18 Z\" fill=\"#F4F7FB\"/><path d=\"M40 18 H52 Q56 18 56 22 V42 Q56 46 52 46 H40 V35 L50 40 V24 L40 29 Z\" fill=\"#FF5A2C\"/></svg>",
+      "css": ".ds-logo { display: inline-flex; width: 64px; height: 64px; } .ds-logo svg { display: block; width: 100%; height: 100%; }"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "site-button-primary",
+      "description": "The main portal action on paper: ink fill, paper text, 8px radius.",
+      "html": "<button class=\"ds-btn-primary\">Explorar componentes <span aria-hidden=\"true\">→</span></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 46px; padding: 0 20px; border: 1px solid #0B1D33; border-radius: 8px; background: #0B1D33; color: #EEF2F7; font: 650 14px/1 'IBM Plex Sans', sans-serif; cursor: pointer; transition: background 0.2s, border-color 0.2s; } .ds-btn-primary:hover { background: #102943; border-color: #102943; } .ds-btn-primary:focus-visible { outline: 2px solid #B83212; outline-offset: 3px; }"
+    },
+    {
+      "name": "Orange Button",
+      "kind": "button",
+      "refersTo": "site-button-orange",
+      "description": "The single closing action on navy: signal fill with ink navy text.",
+      "html": "<button class=\"ds-btn-orange\">Ver no npm <span aria-hidden=\"true\">↗</span></button>",
+      "css": ".ds-btn-orange { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 46px; padding: 0 20px; border: 1px solid #FF5A2C; border-radius: 8px; background: #FF5A2C; color: #0B1D33; font: 650 14px/1 'IBM Plex Sans', sans-serif; cursor: pointer; transition: background 0.2s, border-color 0.2s; } .ds-btn-orange:hover { background: #FF7248; border-color: #FF7248; } .ds-btn-orange:focus-visible { outline: 2px solid #EEF2F7; outline-offset: 3px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "site-button-primary",
+      "description": "Secondary portal action: transparent with a steel hairline.",
+      "html": "<button class=\"ds-btn-ghost\">Ler a documentação</button>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 46px; padding: 0 20px; border: 1px solid #B7C4D6; border-radius: 8px; background: transparent; color: #0A1522; font: 650 14px/1 'IBM Plex Sans', sans-serif; cursor: pointer; transition: background 0.2s, border-color 0.2s; } .ds-btn-ghost:hover { background: rgba(255,255,255,0.5); border-color: #0A1522; } .ds-btn-ghost:focus-visible { outline: 2px solid #B83212; outline-offset: 3px; }"
+    },
+    {
+      "name": "Filter Chip",
+      "kind": "chip",
+      "refersTo": "site-chip",
+      "description": "Index filter in mono; selected state is solid ink.",
+      "html": "<button class=\"ds-chip\" aria-pressed=\"true\">Ações e formulários</button>",
+      "css": ".ds-chip { padding: 7px 10px; border: 1px solid #B7C4D6; border-radius: 999px; background: transparent; color: #596B80; font: 500 10.5px/1 'JetBrains Mono', monospace; letter-spacing: 0.03em; cursor: pointer; } .ds-chip:hover { color: #0A1522; border-color: #0A1522; } .ds-chip[aria-pressed='true'] { background: #0A1522; border-color: #0A1522; color: #F7FAFD; } .ds-chip:focus-visible { outline: 2px solid #B83212; outline-offset: 3px; }"
+    },
+    {
+      "name": "Component Card",
+      "kind": "card",
+      "refersTo": "site-card",
+      "description": "Index card: white surface, hairline border, name, description and mono action.",
+      "html": "<a class=\"ds-card\" href=\"#\"><span class=\"ds-card-cat\">Exibição de dados</span><strong>DataTable</strong><span class=\"ds-card-body\">Tabela com ordenação, paginação e seleção de linhas.</span><span class=\"ds-card-go\">Abrir exemplo completo →</span></a>",
+      "css": ".ds-card { display: flex; flex-direction: column; gap: 7px; min-height: 150px; padding: 16px; border: 1px solid #D2DCE8; border-radius: 8px; background: #F7FAFD; color: #0A1522; text-decoration: none; transition: border-color 0.15s, background 0.15s; } .ds-card:hover { border-color: #0A1522; background: #EEF2F7; } .ds-card-cat { font: 500 8.5px/1 'JetBrains Mono', monospace; letter-spacing: 0.1em; text-transform: uppercase; color: #B83212; } .ds-card strong { font: 600 19px/1.1 'Sora', sans-serif; letter-spacing: -0.035em; } .ds-card-body { font: 400 12.5px/1.55 'IBM Plex Sans', sans-serif; color: #596B80; } .ds-card-go { margin-top: auto; padding-top: 8px; font: 500 10px/1 'JetBrains Mono', monospace; color: #0A1522; } .ds-card:focus-visible { outline: 2px solid #B83212; outline-offset: 3px; }"
+    },
+    {
+      "name": "Code Block",
+      "kind": "custom",
+      "description": "Dark mono listing with a language bar and copy action; long listings scroll.",
+      "html": "<div class=\"ds-code\"><div class=\"ds-code-bar\"><span>TSX</span><span>Copiar</span></div><pre>&lt;Button variant=\"primary\"&gt;Save&lt;/Button&gt;</pre></div>",
+      "css": ".ds-code { overflow: hidden; border: 1px solid #1E3A57; border-radius: 8px; background: #081421; } .ds-code-bar { display: flex; justify-content: space-between; padding: 8px 12px; border-bottom: 1px solid #1E3A57; background: #0B1A2A; color: #9DB3C9; font: 500 9px/1 'JetBrains Mono', monospace; letter-spacing: 0.12em; text-transform: uppercase; } .ds-code pre { max-height: 420px; margin: 0; overflow: auto; padding: 14px 16px; color: #D7E2F0; font: 400 12px/1.7 'JetBrains Mono', monospace; }"
+    },
+    {
+      "name": "Component Laboratory",
+      "kind": "custom",
+      "description": "Index plus live stage; the index selection is the page's signature interaction.",
+      "html": "<div class=\"ds-lab\"><div class=\"ds-lab-index\"><button class=\"ds-lab-item\" aria-pressed=\"true\">Button</button><button class=\"ds-lab-item\">Input</button><button class=\"ds-lab-item\">Tabs</button></div><div class=\"ds-lab-stage\"><span class=\"ds-lab-label\">LIVE</span><strong>Button</strong><p>Botões padronizados e temáticos, com variantes e tamanhos.</p></div></div>",
+      "css": ".ds-lab { display: grid; grid-template-columns: 220px 1fr; overflow: hidden; border: 1px solid #0A1522; border-radius: 12px; background: #F7FAFD; } .ds-lab-index { display: flex; flex-direction: column; gap: 2px; padding: 10px; border-right: 1px solid #D2DCE8; background: #EEF2F7; } .ds-lab-item { padding: 10px; border: 0; border-radius: 6px; background: transparent; color: #25344A; text-align: left; font: 600 14.5px/1 'Sora', sans-serif; cursor: pointer; } .ds-lab-item[aria-pressed='true'] { background: #0A1522; color: #F7FAFD; } .ds-lab-stage { padding: 22px; } .ds-lab-label { display: block; margin-bottom: 8px; color: #B83212; font: 600 9px/1 'JetBrains Mono', monospace; letter-spacing: 0.12em; text-transform: uppercase; } .ds-lab-stage strong { display: block; margin-bottom: 5px; font: 600 25px/1.1 'Sora', sans-serif; letter-spacing: -0.04em; } .ds-lab-stage p { color: #596B80; font: 400 14px/1.55 'IBM Plex Sans', sans-serif; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Component Workshop",
+    "overview": "The portal is a working bench, not a brochure. Components are shown doing their job: a live composition in the first viewport, a laboratory where the index changes the specimen, and example pages where every demo sits in a stage with its real code beside it. The structure follows a project portal: masthead, hero, proof, editorial sections, gallery, themes, languages, accessibility, installation, close.",
+    "keyCharacteristics": [
+      "A live component composition in the first viewport, with the install command and proof strip.",
+      "A component laboratory where selecting an index item swaps the live specimen and code snippet.",
+      "Component pages that read as example sheets, not wiki pages: hero, demo stage, code, previous/next.",
+      "One orange accent, used sparingly, against cool neutrals and deep navy."
+    ],
+    "rules": [
+      {
+        "name": "The Ten Percent Rule",
+        "body": "Signal orange occupies no more than roughly a tenth of any viewport. Its rarity is what makes it a signal.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two-Voice Rule",
+        "body": "Display type is for the frame and section openers; the reading column and component demos use the body face. Code and specs use mono, never the running text.",
+        "section": "typography"
+      },
+      {
+        "name": "The Frame-and-Column Rule",
+        "body": "The world owns the masthead, rails, ground, stage and code treatment. The reading column stays calm: one measure, one body face, no competing decoration behind the text.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-by-Default Rule",
+        "body": "If a surface does not need to float above another, it gets a border or a tint, not a shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do show a real library component within the first viewport.",
+      "Do keep the orange marker rare: one underline, one dot, one CTA.",
+      "Do use hairlines, tonal surfaces and generous section rhythm instead of shadows.",
+      "Do keep the reading column at 65–75ch in IBM Plex Sans.",
+      "Do label code with the real language and keep copy actions visible."
+    ],
+    "donts": [
+      "Don't use gradients, glow, glass, decorative grid fields or emoji as iconography.",
+      "Don't repeat a category label on every card inside a grouped index.",
+      "Don't put a kicker or eyebrow above a heading.",
+      "Don't use one-sided accent bars, hard offset shadows or nested cards.",
+      "Don't replace the library's theme tokens or restyle the components inside src/."
+    ]
+  }
+}

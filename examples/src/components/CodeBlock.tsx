@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { useLanguage } from '../contexts/LanguageContext';
 import Prism from 'prismjs';
 import 'prismjs/themes/prism.css';
 import 'prismjs/components/prism-javascript';
@@ -20,7 +21,14 @@ export const CodeBlock: React.FC<CodeBlockProps> = ({
     showLineNumbers = false,
     title = 'Example Code',
 }) => {
+    const { language: siteLanguage } = useLanguage();
     const [copied, setCopied] = useState(false);
+    const labels =
+        siteLanguage === 'pt'
+            ? { copy: 'Copiar', copied: 'Copiado', aria: 'Copiar código' }
+            : siteLanguage === 'es'
+              ? { copy: 'Copiar', copied: 'Copiado', aria: 'Copiar código' }
+              : { copy: 'Copy', copied: 'Copied', aria: 'Copy code to clipboard' };
 
     useEffect(() => {
         Prism.highlightAll();
@@ -50,14 +58,14 @@ export const CodeBlock: React.FC<CodeBlockProps> = ({
                 <button
                     className="copy-button"
                     onClick={handleCopy}
-                    aria-label="Copy code to clipboard"
+                    aria-label={labels.aria}
                 >
                     {copied ? (
                         <>
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                                 <polyline points="20 6 9 17 4 12" />
                             </svg>
-                            <span>Copied!</span>
+                            <span>{labels.copied}</span>
                         </>
                     ) : (
                         <>
@@ -65,7 +73,7 @@ export const CodeBlock: React.FC<CodeBlockProps> = ({
                                 <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
                                 <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
                             </svg>
-                            <span>Copy</span>
+                            <span>{labels.copy}</span>
                         </>
                     )}
                 </button>

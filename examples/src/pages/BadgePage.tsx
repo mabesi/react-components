@@ -5,13 +5,27 @@ import { Badge, Card, CardBody } from '@mabesi/react-components';
 import { CodeBlock } from '../components/CodeBlock';
 import './Pages.css';
 
+const BellIcon = () => (
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+        <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9" />
+        <path d="M10 21h4" />
+    </svg>
+);
+
+const MailIcon = () => (
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+        <rect x="3" y="5" width="18" height="14" rx="2" />
+        <path d="m3 7 9 6 9-6" />
+    </svg>
+);
+
 export const BadgePage: React.FC = () => {
     return (
         <div className="example-page">
             <Link to="/" className="back-link">← Back to Examples</Link>
 
             <header className="component-page-header">
-                <h1>📛 Badge Component</h1>
+                <h1>Badge Component</h1>
                 <p className="subtitle">Status indicators, labels, and counters.</p>
             </header>
 
@@ -70,11 +84,11 @@ export const BadgePage: React.FC = () => {
                 </div>
                 <div className="example-item" style={{ display: 'flex', gap: '24px', alignItems: 'center' }}>
                     <div style={{ position: 'relative', display: 'inline-block' }}>
-                        <span style={{ fontSize: '24px' }}>🔔</span>
+                        <BellIcon />
                         <Badge variant="danger" dot style={{ position: 'absolute', top: 0, right: 0 }} />
                     </div>
                     <div style={{ position: 'relative', display: 'inline-block' }}>
-                        <span style={{ fontSize: '24px' }}>📧</span>
+                        <MailIcon />
                         <Badge variant="primary" dot style={{ position: 'absolute', top: 0, right: 0 }} />
                     </div>
                 </div>

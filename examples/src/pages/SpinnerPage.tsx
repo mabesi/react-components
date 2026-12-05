@@ -11,7 +11,7 @@ export const SpinnerPage: React.FC = () => {
             <Link to="/" className="back-link">← Back to Examples</Link>
 
             <header className="component-page-header">
-                <h1>↻ Spinner Component</h1>
+                <h1>Spinner Component</h1>
                 <p className="subtitle">Loading indicators for async operations.</p>
             </header>
 

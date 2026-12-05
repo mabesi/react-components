@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
 import {
     Tabs,
@@ -19,7 +19,7 @@ export const TabsPage: React.FC = () => {
             <Link to="/" className="back-link">← Back to Examples</Link>
 
             <header className="component-page-header">
-                <h1>📑 Tabs Component</h1>
+                <h1>Tabs Component</h1>
                 <p className="subtitle">Organize content into flexible, theme-aware sections.</p>
             </header>
 
@@ -38,8 +38,8 @@ export const TabsPage: React.FC = () => {
                         <TabPanel id="profile">
                             <Card variant="outlined">
                                 <CardBody style={{ display: 'flex', gap: '20px', alignItems: 'center' }}>
-                                    <div style={{ width: '80px', height: '80px', borderRadius: '50%', backgroundColor: '#e2e8f0', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '2rem' }}>
-                                        👤
+                                    <div style={{ width: '80px', height: '80px', borderRadius: '50%', backgroundColor: '#e2e8f0', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'sans-serif', fontWeight: 700, color: '#475569' }}>
+                                        JD
                                     </div>
                                     <div>
                                         <h3>John Doe</h3>

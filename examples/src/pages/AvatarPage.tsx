@@ -11,7 +11,7 @@ export const AvatarPage: React.FC = () => {
             <Link to="/" className="back-link">← Back to Examples</Link>
 
             <header className="component-page-header">
-                <h1>👤 Avatar Component</h1>
+                <h1>Avatar Component</h1>
                 <p className="subtitle">User profiles, entities, and status awareness.</p>
             </header>
 

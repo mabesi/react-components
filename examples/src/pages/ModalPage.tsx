@@ -68,13 +68,13 @@ export default function ModalPage() {
         <div className="example-page">
             <Link to="/" className="back-link">← Back to Examples</Link>
 
-            <h1>🪟 Modal Component</h1>
+            <h1>Modal Component</h1>
             <p className="subtitle">Flexible dialogs, popups, and actionable overlays.</p>
 
             <div className="controls">
                 <div className="control-group">
-                    <label>Theme:</label>
-                    <select value={themeName} onChange={(e) => setTheme(e.target.value as any)}>
+                    <label htmlFor="modal-theme">Theme:</label>
+                    <select id="modal-theme" value={themeName} onChange={(e) => setTheme(e.target.value as any)}>
                         <option value="default">Default</option>
                         <option value="minimal">Minimal</option>
                         <option value="modern">Modern</option>
@@ -83,8 +83,8 @@ export default function ModalPage() {
                 </div>
 
                 <div className="control-group">
-                    <label>Language:</label>
-                    <select value={locale} onChange={(e) => setLocale(e.target.value as any)}>
+                    <label htmlFor="modal-language">Language:</label>
+                    <select id="modal-language" value={locale} onChange={(e) => setLocale(e.target.value as any)}>
                         <option value="en">English</option>
                         <option value="pt-BR">Português (BR)</option>
                     </select>

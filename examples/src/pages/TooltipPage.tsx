@@ -11,7 +11,7 @@ export const TooltipPage: React.FC = () => {
             <Link to="/" className="back-link">← Back to Examples</Link>
 
             <header className="component-page-header">
-                <h1>💬 Tooltip Component</h1>
+                <h1>Tooltip Component</h1>
                 <p className="subtitle">Contextual information on hover and focus.</p>
             </header>
 
@@ -86,7 +86,7 @@ export const TooltipPage: React.FC = () => {
                         <CardBody>
                             <h3>Settings</h3>
                             <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginTop: '16px' }}>
-                                <label>Enable Notifications</label>
+                                <span>Enable Notifications</span>
                                 <Tooltip content="Receive daily email digest" position="right">
                                     <span style={{ cursor: 'pointer', borderRadius: '50%', background: '#eee', width: '20px', height: '20px', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.8rem' }}>?</span>
                                 </Tooltip>

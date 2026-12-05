@@ -1,7 +1,11 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { ThemeProvider, I18nProvider, ToastProvider } from '@mabesi/react-components';
 import { LanguageProvider } from './contexts/LanguageContext';
-import HomePage from './pages/HomePage';
+import { SiteLayout } from './site/SiteLayout';
+import { HomePage } from './site/HomePage';
+import { ComponentsPage } from './site/ComponentsPage';
+import { ComponentPage } from './site/ComponentPage';
+import { NotFoundPage } from './site/NotFoundPage';
 import DynamicFormPage from './pages/DynamicFormPage';
 import DataTablePage from './pages/DataTablePage';
 import ModalPage from './pages/ModalPage';
@@ -23,6 +27,7 @@ import { SkeletonPage } from './pages/SkeletonPage';
 import { BreadcrumbPage } from './pages/BreadcrumbPage';
 import { DrawerPage } from './pages/DrawerPage';
 import { ProgressPage } from './pages/ProgressPage';
+import SectionPage from './pages/SectionPage';
 import './App.css';
 
 function App() {
@@ -32,30 +37,36 @@ function App() {
                 <ThemeProvider defaultTheme="modern">
                     <I18nProvider defaultLocale="en">
                         <ToastProvider>
-                            <Routes>
-                                <Route path="/" element={<HomePage />} />
-                                <Route path="/dynamicform" element={<DynamicFormPage />} />
-                                <Route path="/datatable" element={<DataTablePage />} />
-                                <Route path="/modal" element={<ModalPage />} />
-                                <Route path="/button" element={<ButtonPage />} />
-                                <Route path="/card" element={<CardPage />} />
-                                <Route path="/tabs" element={<TabsPage />} />
-                                <Route path="/badge" element={<BadgePage />} />
-                                <Route path="/avatar" element={<AvatarPage />} />
-                                <Route path="/tooltip" element={<TooltipPage />} />
-                                <Route path="/alert" element={<AlertPage />} />
-                                <Route path="/input" element={<InputPage />} />
-                                <Route path="/select" element={<SelectPage />} />
-                                <Route path="/checkbox" element={<CheckboxPage />} />
-                                <Route path="/spinner" element={<SpinnerPage />} />
-                                <Route path="/accordion" element={<AccordionPage />} />
-                                <Route path="/toast" element={<ToastPage />} />
-                                <Route path="/switch" element={<SwitchPage />} />
-                                <Route path="/skeleton" element={<SkeletonPage />} />
-                                <Route path="/breadcrumb" element={<BreadcrumbPage />} />
-                                <Route path="/drawer" element={<DrawerPage />} />
-                                <Route path="/progress" element={<ProgressPage />} />
-                            </Routes>
+                            <SiteLayout>
+                                <Routes>
+                                    <Route path="/" element={<HomePage />} />
+                                    <Route path="/components" element={<ComponentsPage />} />
+
+                                    <Route path="/dynamicform" element={<ComponentPage slug="dynamicform"><DynamicFormPage /></ComponentPage>} />
+                                    <Route path="/datatable" element={<ComponentPage slug="datatable"><DataTablePage /></ComponentPage>} />
+                                    <Route path="/modal" element={<ComponentPage slug="modal"><ModalPage /></ComponentPage>} />
+                                    <Route path="/button" element={<ComponentPage slug="button"><ButtonPage /></ComponentPage>} />
+                                    <Route path="/card" element={<ComponentPage slug="card"><CardPage /></ComponentPage>} />
+                                    <Route path="/tabs" element={<ComponentPage slug="tabs"><TabsPage /></ComponentPage>} />
+                                    <Route path="/badge" element={<ComponentPage slug="badge"><BadgePage /></ComponentPage>} />
+                                    <Route path="/avatar" element={<ComponentPage slug="avatar"><AvatarPage /></ComponentPage>} />
+                                    <Route path="/tooltip" element={<ComponentPage slug="tooltip"><TooltipPage /></ComponentPage>} />
+                                    <Route path="/alert" element={<ComponentPage slug="alert"><AlertPage /></ComponentPage>} />
+                                    <Route path="/input" element={<ComponentPage slug="input"><InputPage /></ComponentPage>} />
+                                    <Route path="/select" element={<ComponentPage slug="select"><SelectPage /></ComponentPage>} />
+                                    <Route path="/checkbox" element={<ComponentPage slug="checkbox"><CheckboxPage /></ComponentPage>} />
+                                    <Route path="/spinner" element={<ComponentPage slug="spinner"><SpinnerPage /></ComponentPage>} />
+                                    <Route path="/accordion" element={<ComponentPage slug="accordion"><AccordionPage /></ComponentPage>} />
+                                    <Route path="/toast" element={<ComponentPage slug="toast"><ToastPage /></ComponentPage>} />
+                                    <Route path="/switch" element={<ComponentPage slug="switch"><SwitchPage /></ComponentPage>} />
+                                    <Route path="/skeleton" element={<ComponentPage slug="skeleton"><SkeletonPage /></ComponentPage>} />
+                                    <Route path="/breadcrumb" element={<ComponentPage slug="breadcrumb"><BreadcrumbPage /></ComponentPage>} />
+                                    <Route path="/drawer" element={<ComponentPage slug="drawer"><DrawerPage /></ComponentPage>} />
+                                    <Route path="/progress" element={<ComponentPage slug="progress"><ProgressPage /></ComponentPage>} />
+                                    <Route path="/section" element={<ComponentPage slug="section"><SectionPage /></ComponentPage>} />
+                                    <Route path="*" element={<NotFoundPage />} />
+                                </Routes>
+                            </SiteLayout>
                         </ToastProvider>
                     </I18nProvider>
                 </ThemeProvider>
