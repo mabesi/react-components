@@ -112,7 +112,7 @@ export function HomePage() {
                                     <Avatar name="Mabesi UI" size="medium" />
                                     <div className="hero__team-copy">
                                         <strong>React Components</strong>
-                                        <span>Design system · v0.1.3</span>
+                                        <span>Design system · v0.1.4</span>
                                     </div>
                                     <span className="badge-slot">
                                         <Badge variant="success" size="small">live</Badge>

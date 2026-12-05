@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <code>Status: v0.1.3 · MIT · React 18+</code>
+  <code>Status: v0.1.4 · MIT · React 18+</code>
 </p>
 
 ---
@@ -36,30 +36,30 @@ Whether you are building a simple dashboard or a complex enterprise application,
 
 | Component | Description | Key Features |
 |:---|:---|:---|
-| **[Accordion](./docs/ACCORDION.md)** | Expandable content sections for organizing large amounts of information. | • Allow multiple open<br>• Default expanded state<br>• Smooth animations<br>• Accessible (WAI-ARIA) |
-| **[Alert](./docs/ALERT.md)** | standard feedback messages for user actions and system states. | • 4 Semantic variants (Info, Success, Warning, Error)<br>• Dismissible<br>• Custom icons<br>• Title support |
-| **[Avatar](./docs/AVATAR.md)** | visual representation of a user or entity. | • Image, text (initials), or icon fallback<br>• Status indicators (online, busy, etc.)<br>• Multiple sizes and shapes |
-| **[Badge](./docs/BADGE.md)** | Small status indicators for numbers or text labels. | • Semantic color variants<br>• Pill and rounded shapes<br>• Counter visualization<br>• Outlined mode |
-| **[Breadcrumb](./docs/BREADCRUMB.md)** | Navigation aid showing page hierarchy. | • Custom separators<br>• Truncation support<br>• Clickable items<br>• Accessible navigation |
-| **[Button](./docs/BUTTON.md)** | Standardized, theme-aware interactive buttons. | • 9 Variants (Primary, Ghost, Danger, etc.)<br>• 3 Sizes<br>• Loading states<br>• Icon support (start/end) |
-| **[Card](./docs/CARD.md)** | Flexible content containers for organizing related information. | • Header, Body, Footer, and Image subcomponents<br>• 3 Variants (Elevated, Outlined, Filled)<br>• Interactive states |
-| **[Checkbox](./docs/CHECKBOX.md)** | Selection control for boolean values. | • Indeterminate state support<br>• Error states<br>• Custom SVG icons<br>• Keyboard accessible |
-| **[DataTable](./docs/DATATABLE.md)** | Feature-rich component for displaying and interacting with tabular data. | • Sortable columns<br>• Pagination and page size control<br>• Row selection (single/multi)<br>• Mobile responsive (card view) |
-| **[Drawer](./docs/DRAWER.md)** | Side panel overlay for navigation or actions. | • Left/Right/Top/Bottom placement<br>• Backdrop options<br>• Smooth transitions<br>• Focus management |
-| **[DynamicForm](./docs/DYNAMICFORM.md)** | Powerful engine to build complex forms from JSON configurations. | • 30+ Field presets<br>• Auto-translation (i18n)<br>• Sync/Async validation<br>• Conditional logic & dependencies |
-| **[Input](./docs/INPUT.md)** | Enhanced text input fields for data entry. | • Validation states (error, success)<br>• Leading and trailing icons<br>• Helper text<br>• Accessible labels |
-| **[Modal](./docs/MODAL.md)** | Dialogs, popups, and actionable overlays. | • 4 Sizes (Small to Fullscreen)<br>• Focus trapping<br>• Portal rendering<br>• Keyboard navigation (Esc to close) |
-| **[ProgressBar](./docs/PROGRESSBAR.md)** | Visual indicator of operation progress. | • Deterministic & Indeterminate<br>• Label support<br>• Striped/Animated variants<br>• Custom colors |
-| **[Section](./docs/SECTION.md)** | Container for grouping content with headers. | • Collapsible support<br>• Custom titles<br>• Styling support<br>• Default expanded state |
-| **[Select](./docs/SELECT.md)** | Customizable dropdown menus for option selection. | • Single and multiple selection<br>• Searchable options<br>• Custom option rendering<br>• Form integration |
-| **[Skeleton](./docs/SKELETON.md)** | Placeholder loading state for content. | • Text, Circular, Rectangular variants<br>• Pulse/Wave animations<br>• Responsive sizing<br>• Theme aware |
-| **[Spinner](./docs/SPINNER.md)** | Visual indicators for loading states. | • Multiple sizes<br>• Color variants<br>• Lightweight implementation |
-| **[Switch](./docs/SWITCH.md)** | Toggle control for binary states. | • Controlled/Uncontrolled<br>• With icons/labels<br>• Sizes (Small/Medium/Large)<br>• Disabled state |
-| **[Tabs](./docs/TABS.md)** | Content organization into flexible, switchable sections. | • 4 Visual variants<br>• Controlled & Uncontrolled modes<br>• Keyboard navigation<br>• Disabled states |
-| **[Toast](./docs/TOAST.md)** | Brief, non-blocking notification messages. | • Auto-dismiss with configurable duration<br>• Global `useToast` hook<br>• 4 Semantic variants<br>• Positioning options |
-| **[Tooltip](./docs/TOOLTIP.md)** | Contextual information displayed on hover or focus. | • 4 Positioning options<br>• Custom delays<br>• Rich content support<br>• Keyboard accessible |
+| **[Accordion](https://github.com/mabesi/react-components/blob/main/docs/ACCORDION.md)** | Expandable content sections for organizing large amounts of information. | • Allow multiple open<br>• Default expanded state<br>• Smooth animations<br>• Accessible (WAI-ARIA) |
+| **[Alert](https://github.com/mabesi/react-components/blob/main/docs/ALERT.md)** | standard feedback messages for user actions and system states. | • 4 Semantic variants (Info, Success, Warning, Error)<br>• Dismissible<br>• Custom icons<br>• Title support |
+| **[Avatar](https://github.com/mabesi/react-components/blob/main/docs/AVATAR.md)** | visual representation of a user or entity. | • Image, text (initials), or icon fallback<br>• Status indicators (online, busy, etc.)<br>• Multiple sizes and shapes |
+| **[Badge](https://github.com/mabesi/react-components/blob/main/docs/BADGE.md)** | Small status indicators for numbers or text labels. | • Semantic color variants<br>• Pill and rounded shapes<br>• Counter visualization<br>• Outlined mode |
+| **[Breadcrumb](https://github.com/mabesi/react-components/blob/main/docs/BREADCRUMB.md)** | Navigation aid showing page hierarchy. | • Custom separators<br>• Truncation support<br>• Clickable items<br>• Accessible navigation |
+| **[Button](https://github.com/mabesi/react-components/blob/main/docs/BUTTON.md)** | Standardized, theme-aware interactive buttons. | • 9 Variants (Primary, Ghost, Danger, etc.)<br>• 3 Sizes<br>• Loading states<br>• Icon support (start/end) |
+| **[Card](https://github.com/mabesi/react-components/blob/main/docs/CARD.md)** | Flexible content containers for organizing related information. | • Header, Body, Footer, and Image subcomponents<br>• 3 Variants (Elevated, Outlined, Filled)<br>• Interactive states |
+| **[Checkbox](https://github.com/mabesi/react-components/blob/main/docs/CHECKBOX.md)** | Selection control for boolean values. | • Indeterminate state support<br>• Error states<br>• Custom SVG icons<br>• Keyboard accessible |
+| **[DataTable](https://github.com/mabesi/react-components/blob/main/docs/DATATABLE.md)** | Feature-rich component for displaying and interacting with tabular data. | • Sortable columns<br>• Pagination and page size control<br>• Row selection (single/multi)<br>• Mobile responsive (card view) |
+| **[Drawer](https://github.com/mabesi/react-components/blob/main/docs/DRAWER.md)** | Side panel overlay for navigation or actions. | • Left/Right/Top/Bottom placement<br>• Backdrop options<br>• Smooth transitions<br>• Focus management |
+| **[DynamicForm](https://github.com/mabesi/react-components/blob/main/docs/DYNAMICFORM.md)** | Powerful engine to build complex forms from JSON configurations. | • 30+ Field presets<br>• Auto-translation (i18n)<br>• Sync/Async validation<br>• Conditional logic & dependencies |
+| **[Input](https://github.com/mabesi/react-components/blob/main/docs/INPUT.md)** | Enhanced text input fields for data entry. | • Validation states (error, success)<br>• Leading and trailing icons<br>• Helper text<br>• Accessible labels |
+| **[Modal](https://github.com/mabesi/react-components/blob/main/docs/MODAL.md)** | Dialogs, popups, and actionable overlays. | • 4 Sizes (Small to Fullscreen)<br>• Focus trapping<br>• Portal rendering<br>• Keyboard navigation (Esc to close) |
+| **[ProgressBar](https://github.com/mabesi/react-components/blob/main/docs/PROGRESSBAR.md)** | Visual indicator of operation progress. | • Deterministic & Indeterminate<br>• Label support<br>• Striped/Animated variants<br>• Custom colors |
+| **[Section](https://github.com/mabesi/react-components/blob/main/docs/SECTION.md)** | Container for grouping content with headers. | • Collapsible support<br>• Custom titles<br>• Styling support<br>• Default expanded state |
+| **[Select](https://github.com/mabesi/react-components/blob/main/docs/SELECT.md)** | Customizable dropdown menus for option selection. | • Single and multiple selection<br>• Searchable options<br>• Custom option rendering<br>• Form integration |
+| **[Skeleton](https://github.com/mabesi/react-components/blob/main/docs/SKELETON.md)** | Placeholder loading state for content. | • Text, Circular, Rectangular variants<br>• Pulse/Wave animations<br>• Responsive sizing<br>• Theme aware |
+| **[Spinner](https://github.com/mabesi/react-components/blob/main/docs/SPINNER.md)** | Visual indicators for loading states. | • Multiple sizes<br>• Color variants<br>• Lightweight implementation |
+| **[Switch](https://github.com/mabesi/react-components/blob/main/docs/SWITCH.md)** | Toggle control for binary states. | • Controlled/Uncontrolled<br>• With icons/labels<br>• Sizes (Small/Medium/Large)<br>• Disabled state |
+| **[Tabs](https://github.com/mabesi/react-components/blob/main/docs/TABS.md)** | Content organization into flexible, switchable sections. | • 4 Visual variants<br>• Controlled & Uncontrolled modes<br>• Keyboard navigation<br>• Disabled states |
+| **[Toast](https://github.com/mabesi/react-components/blob/main/docs/TOAST.md)** | Brief, non-blocking notification messages. | • Auto-dismiss with configurable duration<br>• Global `useToast` hook<br>• 4 Semantic variants<br>• Positioning options |
+| **[Tooltip](https://github.com/mabesi/react-components/blob/main/docs/TOOLTIP.md)** | Contextual information displayed on hover or focus. | • 4 Positioning options<br>• Custom delays<br>• Rich content support<br>• Keyboard accessible |
 
-[Browse all documentation](./docs/index.md)
+[Browse all documentation](https://github.com/mabesi/react-components/blob/main/docs/index.md)
 
 ## Features
 
@@ -95,7 +95,7 @@ function App() {
 
 ## Documentation
 
-Detailed documentation for each component is available in the [`docs`](./docs/) directory.
+Detailed documentation for each component is available in the [`docs`](https://github.com/mabesi/react-components/blob/main/docs/) directory.
 
 ## Themes
 

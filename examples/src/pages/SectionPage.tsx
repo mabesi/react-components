@@ -53,12 +53,12 @@ export default function SectionPage() {
                 </div>
                 <div className="example-item">
                     <Section title="Changelog" collapsible defaultExpanded={false}>
-                        <p>0.1.3 adds the Section example and refreshes the documentation index.</p>
+                        <p>0.1.4 publishes the Section example and refreshes the documentation index.</p>
                     </Section>
                 </div>
                 <CodeBlock
                     code={`<Section title="Changelog" collapsible defaultExpanded={false}>
-    <p>0.1.3 adds the Section example and refreshes the documentation index.</p>
+    <p>0.1.4 publishes the Section example and refreshes the documentation index.</p>
 </Section>`}
                     language="tsx"
                 />

@@ -140,7 +140,7 @@ export function SiteLayout({ children }: { children: React.ReactNode }) {
                         <img className="brand__lockup" src={`${base}logo-lockup.png`} alt="" width="200" height="48" />
                         <span className="status">
                             <span className="status__dot" aria-hidden="true" />
-                            <span>0.1.3</span>
+                            <span>0.1.4</span>
                         </span>
                     </Link>
 
