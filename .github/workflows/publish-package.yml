@@ -3,6 +3,7 @@ name: Publish Package to NPM
 on:
   release:
     types: [created]
+  workflow_dispatch:
 
 jobs:
   publish:
@@ -31,10 +32,10 @@ jobs:
       - name: Verify and Build
         run: npm run prepublishOnly
 
-      # Publish to NPM using Trusted Publishing (OIDC)
-      # Requires "id-token: write" permission (already set)
-      # and the repository to be connected in npm settings.
+      # Trusted Publishing (OIDC): no long-lived NPM_TOKEN.
+      # The package must be connected to this repository in npm settings.
+      - name: Ensure latest npm
+        run: npm install -g npm@latest
+
       - name: Publish to NPM
         run: npm publish --access public --provenance
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
